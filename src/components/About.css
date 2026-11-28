@@ -1,0 +1,16 @@
+.about { display: grid; grid-template-columns: 320px 1fr; gap: 2.5rem; align-items: start; }
+.about__card { text-align: center; padding: 2.25rem 1.5rem; border-radius: var(--radius); background: linear-gradient(160deg, var(--surface-2), var(--surface)); border: 1px solid var(--border); }
+.about__avatar { display: grid; place-items: center; width: 104px; height: 104px; margin: 0 auto 1.25rem; border-radius: 50%; background: var(--grad); font-family: var(--font-head); font-size: 2rem; font-weight: 700; color: #fff; box-shadow: 0 0 0 6px rgba(139, 92, 246, 0.18); }
+.about__card h3 { font-size: 1.35rem; }
+.about__role { color: #c4b5fd; font-weight: 600; margin-top: 0.3rem; }
+.about__qual { color: var(--muted); font-size: 0.95rem; margin-top: 0.5rem; }
+.about__mail { display: inline-block; margin-top: 1rem; font-size: 0.95rem; color: #93c5fd; word-break: break-all; }
+.about__mail:hover { text-decoration: underline; }
+.about__summary { color: var(--muted); font-size: 1.08rem; }
+.about__list { display: grid; grid-template-columns: repeat(2, 1fr); gap: 0.9rem; margin-top: 1.75rem; }
+.about__list li { display: flex; gap: 0.7rem; align-items: flex-start; padding: 0.9rem 1rem; border-radius: 14px; background: var(--surface); border: 1px solid var(--border); font-size: 0.97rem; line-height: 1.5; transition: border-color 0.2s, transform 0.2s; }
+.about__list li:hover { border-color: #8b5cf6; transform: translateY(-2px); }
+.about__list svg { flex: none; margin-top: 3px; color: #a78bfa; font-size: 1.1rem; }
+
+@media (max-width: 900px) { .about { grid-template-columns: 1fr; } .about__card { max-width: 420px; width: 100%; margin: 0 auto; } }
+@media (max-width: 560px) { .about__list { grid-template-columns: 1fr; } }
